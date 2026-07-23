@@ -1,0 +1,14 @@
+# Local .terraform directories
+**/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Sensitive variable files (Uncomment if you don't want terraform.tfvars committed)
+# terraform.tfvars
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
