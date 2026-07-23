@@ -36,7 +36,7 @@ aks_clusters = {
     acr_key            = "acr_dev"
     default_node_pool = {
       name       = "systempool"
-      node_count = 2
+      node_count = 1
       vm_size    = "Standard_D2s_v3"
     }
     tags               = { Environment = "Dev" }
@@ -48,7 +48,7 @@ aks_clusters = {
     acr_key            = "acr_prod"
     default_node_pool = {
       name       = "systempool"
-      node_count = 2
+      node_count = 1
       vm_size    = "Standard_D2s_v3"
     }
     tags               = { Environment = "Prod" }
